@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            template Basic
+        </title>
+    </head>
+    <body>
+        <h1>Template Basic</h1>
+        <! -- This is 1st  comment -->
+      
+        <p>Welcome to the blog home page!</p>
+        <p>Name: {{name}}</p>         <!-- Variables -->
+        <p>Age : {{age}}</p>
+        <p>First skill : {{skills.1}}</p>       <!-- display single value using index-->
+        <p>Skills : {{skills}}</p>                <!--Display complete list-->
+        <p>User Name : {{user.name}}</p>
+        <p>User age : {{user.age}}</p>
+        <h2>Blog Information</h2>
+        <p>Title : {{blog.title}}</p>
+        <p>Author_name : {{blog.author.name}}</p>  <!-- Nested dictionary -->
+        <p>content : {{blog.content|safe}}</p>    
+        <p>created_at : {{blog.created_at}}</p>
+        <p>Default Empty value: {{empty_value|default:"No value Provided"}}</p>
+        <p>Default Empty value: {{empty_value|default_if_none:"No data"}}</p>
+    </body>
+</html>
